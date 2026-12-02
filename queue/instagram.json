@@ -1,0 +1,381 @@
+{
+ "timezone_note": "slot_utc is UTC; Rome is UTC+1 in December",
+ "posts": [
+  {
+   "slot_utc": "2026-12-03T12:00:00Z",
+   "number": "002",
+   "slug": "002-brand-sold",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/002-brand-sold/7.jpg"
+   ],
+   "caption": "Is that \"buy it for life\" brand still the same company?\n\nBrands get bought. The new owner paid for the reputation, not the factory. Then materials get thinner, production moves, the warranty narrows. Same logo, same price.\n\nIt isn't automatic. Some brands change hands and stay good. So check three things: who owns it today, where it's made now, and whether the warranty changed.\n\nA recommendation from 2012 is a recommendation for a product that may no longer exist.\n\nSend this to someone about to buy on reputation alone.\n\n#buyitforlife #bifl #builttolast #qualityoverquantity #deinfluencing",
+   "alt_text": null,
+   "first_comment": "Which brand do you think got worse after it was sold?"
+  },
+  {
+   "slot_utc": "2026-12-03T17:00:00Z",
+   "number": "004",
+   "slug": "004-right-to-repair",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/004-right-to-repair/7.jpg"
+   ],
+   "caption": "EU right to repair: what changed on 31 July 2026.\n\n- You can ask the manufacturer to repair products that are repairable under EU law, free or at a reasonable price\n- Choose repair over replacement and your legal guarantee is extended by at least 12 months\n- Manufacturers must give you repair information and spare parts at a reasonable price\n- Covers household and electronic products such as washing machines, vacuum cleaners, phones and tablets\n- A European repair platform is expected in 2027\n\nSource: European Commission, 31 July 2026.\n\nSave this for the next time something breaks.\n\n#righttorepair #buyitforlife #bifl #repairdontreplace #circulareconomy",
+   "alt_text": null,
+   "first_comment": "Not in the EU? Tell us what repair rights look like where you live."
+  },
+  {
+   "slot_utc": "2026-12-03T20:00:00Z",
+   "number": "006",
+   "slug": "006-levis-501",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/006-levis-501/7.jpg"
+   ],
+   "caption": "Are Levi's 501 jeans buy it for life? The verdict.\n\nPatented on 20 May 1873. Riveted at the stress points, buttons instead of a zip, and denim you can patch for decades.\n\nThe catch: Levi's says it has changed the 501 more than 30 times. A pair from today is not a pair from 1980.\n\nVerdict: buy them. Buy them second-hand first.\n\nSend this to someone about to buy their fifth pair of cheap jeans.\n\nPhoto: Olgierd Rudak, CC0, via Wikimedia Commons.\n\n#buyitforlife #bifl #levis501 #denim #builttolast",
+   "alt_text": null,
+   "first_comment": "How old is your oldest pair of 501s?"
+  },
+  {
+   "slot_utc": "2026-12-04T12:00:00Z",
+   "number": "007",
+   "slug": "007-repair-first",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/007-repair-first/1.jpg"
+   ],
+   "caption": "The buy it for life rule nobody selling you something will say: repair first, used second, new last.\n\nThe most durable thing you can buy is usually the thing you already own.\n\nSave this for the next time you're about to click \"add to cart\".\n\n#buyitforlife #bifl #repairdontreplace #underconsumptioncore #secondhand",
+   "alt_text": "Text on a receipt-style card: Repair first. Used second. New last.",
+   "first_comment": "What's the last thing you repaired instead of replacing?"
+  },
+  {
+   "slot_utc": "2026-12-04T17:00:00Z",
+   "number": "008",
+   "slug": "008-casio-f91w",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/008-casio-f91w/7.jpg"
+   ],
+   "caption": "Is the Casio F-91W the best buy it for life watch under $25? The verdict.\n\nOn sale since June 1989. About $20. A battery rated for roughly 7 years, and a standard coin cell when it runs out.\n\nThe catch: water resistant is not waterproof. Rain yes, swimming no.\n\nAbout $3 a year. Verdict: buy it.\n\nSend this to the friend who thinks a good watch has to be expensive.\n\nPhoto: Multicherry, CC BY-SA 4.0, via Wikimedia Commons.\n\n#buyitforlife #bifl #casiof91w #casio #builttolast",
+   "alt_text": null,
+   "first_comment": "What year did you get yours, and is it still running?"
+  },
+  {
+   "slot_utc": "2026-12-04T20:00:00Z",
+   "number": "009",
+   "slug": "009-oldest-thing",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/009-oldest-thing/1.jpg"
+   ],
+   "caption": "What's the oldest thing you own that still works?\n\nNot the most expensive. The oldest. A watch, a pan, a jacket, a radio.\n\nTell us what it is and the year. The best answers become posts.\n\n#buyitforlife #bifl #builttolast #stillworks #heirloom",
+   "alt_text": "Text on a receipt-style card: What's the oldest thing you own that still works? Tell us the year.",
+   "first_comment": null
+  },
+  {
+   "slot_utc": "2026-12-05T12:00:00Z",
+   "number": "010",
+   "slug": "010-warranty-lines",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/010-warranty-lines/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/010-warranty-lines/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/010-warranty-lines/3.jpg"
+   ],
+   "caption": "How to read a lifetime warranty in 30 seconds.\n\nThree lines matter:\n1. What's covered\n2. What's excluded\n3. Who decides\n\nIf \"normal wear and tear\" is excluded, so is using the product.\n\nSave this for the next \"lifetime\" label.\n\n#buyitforlife #bifl #lifetimewarranty #consumerrights #builttolast",
+   "alt_text": null,
+   "first_comment": "Which brand has actually honoured its warranty for you?"
+  },
+  {
+   "slot_utc": "2026-12-05T17:00:00Z",
+   "number": "011",
+   "slug": "011-lodge-skillet",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/011-lodge-skillet/7.jpg"
+   ],
+   "caption": "Is a Lodge cast iron skillet buy it for life? The verdict.\n\nMade in South Pittsburg, Tennessee since 1896, by a company still owned by the same family. It's iron and oil. No coating to peel, no parts to break.\n\nThe catch: it's heavy, and it rusts if you neglect it. The good news is that rust comes off.\n\nAbout $25. Verdict: buy one, then never again.\n\nSend this to someone on their third non-stick pan.\n\nPhoto: Cullen328, CC BY-SA 3.0, via Wikimedia Commons.\n\n#buyitforlife #bifl #castiron #lodgecastiron #builttolast",
+   "alt_text": null,
+   "first_comment": "Is yours inherited or bought? How old?"
+  },
+  {
+   "slot_utc": "2026-12-05T20:00:00Z",
+   "number": "012",
+   "slug": "012-jeans-math",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/012-jeans-math/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/012-jeans-math/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/012-jeans-math/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/012-jeans-math/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/012-jeans-math/5.jpg"
+   ],
+   "caption": "$30 jeans or $100 jeans? Cost per wear, calculated.\n\n$30 worn 50 times: $0.60 a wear.\n$100 worn 400 times: $0.25 a wear.\n\nThe expensive pair costs less than half per wear. But only if you actually wear it 400 times.\n\nThese are example numbers. The formula is the point: price ÷ wears.\n\nSend this to someone who says they can't afford good jeans.\n\n#buyitforlife #bifl #costperwear #slowfashion #denim",
+   "alt_text": null,
+   "first_comment": "What's the most-worn thing in your wardrobe? Guess the number of wears."
+  },
+  {
+   "slot_utc": "2026-12-06T12:00:00Z",
+   "number": "013",
+   "slug": "013-glue",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/013-glue/1.jpg"
+   ],
+   "caption": "A buy it for life test you can do in the shop: look at how it's held together.\n\nStitches can be redone. Screws can be undone. Glue can't be repaired.\n\nSave this and check the seams before you pay.\n\n#buyitforlife #bifl #righttorepair #builttolast #repairdontreplace",
+   "alt_text": "Text on a receipt-style card: Glue can't be repaired. Stitches can. Screws can. Check how it's held together before you pay.",
+   "first_comment": "Shoes, phones, furniture: where has glue let you down?"
+  },
+  {
+   "slot_utc": "2026-12-06T17:00:00Z",
+   "number": "014",
+   "slug": "014-zippo",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/014-zippo/7.jpg"
+   ],
+   "caption": "Is a Zippo lighter buy it for life? The verdict.\n\nMade in Bradford, Pennsylvania since the early 1930s, with a lifetime guarantee. Zippo says that after more than 600 million lighters it has never charged to repair one.\n\nThe catch: the fuel evaporates. Leave it in a drawer and it's dry in weeks.\n\nVerdict: buy it, if you'll refill it.\n\nSend this to someone who buys disposable lighters by the pack.\n\nPhoto: Hardyg, public domain, via Wikimedia Commons.\n\n#buyitforlife #bifl #zippo #lifetimewarranty #builttolast",
+   "alt_text": null,
+   "first_comment": "Whose Zippo are you carrying: yours, your dad's, your grandad's?"
+  },
+  {
+   "slot_utc": "2026-12-06T20:00:00Z",
+   "number": "015",
+   "slug": "015-for-life",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/015-for-life/7.jpg"
+   ],
+   "caption": "\"Buy it for life\" doesn't mean it lasts forever. Here's what it means.\n\nAlmost nothing survives a lifetime untouched. The deal is: spend more, buy less, and look after it. Boots get resoled. Cast iron gets seasoned. Knives get sharpened.\n\nSo the question was never \"will it last forever?\" It's \"can I keep it going?\"\n\nSave this. It's how to read every post on this page.\n\n#buyitforlife #bifl #builttolast #repairdontreplace #underconsumptioncore",
+   "alt_text": null,
+   "first_comment": "What do you maintain that most people would have thrown away?"
+  },
+  {
+   "slot_utc": "2026-12-07T12:00:00Z",
+   "number": "016",
+   "slug": "016-cost-per-year",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/016-cost-per-year/1.jpg"
+   ],
+   "caption": "The only price tag that matters for buy it for life: cost per year.\n\n(price + repairs) ÷ years you'll use it.\n\nA $25 pan you keep for 25 years costs $1 a year. A $30 pan you replace every 3 years costs $10 a year.\n\nSave this formula.\n\n#buyitforlife #bifl #costperwear #builttolast #underconsumptioncore",
+   "alt_text": "Text on a receipt-style card: Cost per year is the only price tag. Price plus repairs, divided by the years you'll use it.",
+   "first_comment": "What's the best cost-per-year thing you own?"
+  },
+  {
+   "slot_utc": "2026-12-07T17:00:00Z",
+   "number": "017",
+   "slug": "017-leatherman",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/017-leatherman/7.jpg"
+   ],
+   "caption": "Is a Leatherman multi-tool buy it for life? The verdict.\n\nTim Leatherman's first order was 500 tools in spring 1983. They're still built in Portland, Oregon, with a 25-year warranty. The Wave+ packs 18 tools for about $125.\n\nThe catch: 25 years is not a lifetime. It is an honest number, though.\n\nAbout $5 a year. Verdict: buy it.\n\nSend this to someone who keeps borrowing your pliers.\n\nPhoto: GerifalteDelSabana, CC BY-SA 4.0, via Wikimedia Commons. Shown: Leatherman Wingman.\n\n#buyitforlife #bifl #leatherman #multitool #edc",
+   "alt_text": null,
+   "first_comment": "Which Leatherman do you carry, and since when?"
+  },
+  {
+   "slot_utc": "2026-12-07T20:00:00Z",
+   "number": "018",
+   "slug": "018-pan-math",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/018-pan-math/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/018-pan-math/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/018-pan-math/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/018-pan-math/4.jpg"
+   ],
+   "caption": "Non-stick pan or cast iron? Ten years of cost, calculated.\n\n$30 non-stick, replaced every 3 years: $120.\n$25 cast iron, replaced never: $25.\n\nThe cheap option is the one you buy once.\n\nThese are example numbers. Plug in your own.\n\nSend this to someone on their fourth non-stick pan.\n\n#buyitforlife #bifl #castiron #costperwear #builttolast",
+   "alt_text": null,
+   "first_comment": "How many non-stick pans have you thrown away?"
+  },
+  {
+   "slot_utc": "2026-12-08T12:00:00Z",
+   "number": "019",
+   "slug": "019-sealed-battery",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/019-sealed-battery/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/019-sealed-battery/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/019-sealed-battery/3.jpg"
+   ],
+   "caption": "A buy it for life question for anything with a battery: can I change it myself?\n\nEvery battery wears out. If you can't swap it, the product dies when the battery does.\n\nSave this before your next headphones, toothbrush or phone.\n\n#buyitforlife #bifl #righttorepair #plannedobsolescence #repairdontreplace",
+   "alt_text": null,
+   "first_comment": "What did you throw away just because the battery died?"
+  },
+  {
+   "slot_utc": "2026-12-08T17:00:00Z",
+   "number": "020",
+   "slug": "020-le-creuset",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/020-le-creuset/7.jpg"
+   ],
+   "caption": "Is a Le Creuset Dutch oven buy it for life? The verdict.\n\nEnamelled cast iron with no moving parts and no seasoning to maintain. The iron will outlast you.\n\nThe catch: the enamel can chip, and the lifetime warranty has fine print. Original buyer only, no wear and tear, and owners report refused claims.\n\nVerdict: buy it for the pot. Not for the warranty.\n\nSend this to someone about to spend $400 on cookware.\n\nPhoto: Jérémy-Günther-Heinz Jähnick, CC BY-SA 3.0, via Wikimedia Commons.\n\n#buyitforlife #bifl #lecreuset #dutchoven #builttolast",
+   "alt_text": null,
+   "first_comment": "Has Le Creuset honoured its warranty for you? Yes or no."
+  },
+  {
+   "slot_utc": "2026-12-08T20:00:00Z",
+   "number": "021",
+   "slug": "021-got-worse",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/021-got-worse/1.jpg"
+   ],
+   "caption": "Which \"buy it for life\" brand got worse after you trusted it?\n\nName the brand and the year you noticed. We're building the list of what stopped lasting.\n\n#buyitforlife #bifl #builttolast #deinfluencing #qualityoverquantity",
+   "alt_text": "Text on a receipt-style card: Which brand got worse after you trusted it? Name it. Tell us the year you noticed.",
+   "first_comment": null
+  },
+  {
+   "slot_utc": "2026-12-09T12:00:00Z",
+   "number": "022",
+   "slug": "022-used-first",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/022-used-first/1.jpg"
+   ],
+   "caption": "The cheapest way to buy it for life: buy it used.\n\nSomeone else already paid for the first ten years, and already proved it survives them.\n\nSave this for your next purchase.\n\n#buyitforlife #bifl #secondhand #thrifted #underconsumptioncore",
+   "alt_text": "Text on a receipt-style card: Used is the cheapest way to buy quality. Someone else already paid for the first ten years.",
+   "first_comment": "Best thing you ever bought second-hand?"
+  },
+  {
+   "slot_utc": "2026-12-09T17:00:00Z",
+   "number": "023",
+   "slug": "023-swiss-army",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/023-swiss-army/7.jpg"
+   ],
+   "caption": "Is a Swiss Army Knife buy it for life? The verdict.\n\nIt began in a workshop in Ibach, Switzerland, in 1884. The officer's knife was patented in 1897, and you can still buy a version of it today.\n\nThe catch: the warranty covers defects, not wear.\n\nVerdict: buy it. Keep it out of your carry-on.\n\nSend this to someone who has lost three of them at airport security.\n\nPhoto: Elmschrat, CC BY-SA 4.0, via Wikimedia Commons. Shown: Victorinox Fieldmaster.\n\n#buyitforlife #bifl #victorinox #swissarmyknife #edc",
+   "alt_text": null,
+   "first_comment": "How old is yours, and who gave it to you?"
+  },
+  {
+   "slot_utc": "2026-12-09T20:00:00Z",
+   "number": "024",
+   "slug": "024-fix-cast-iron",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/024-fix-cast-iron/6.jpg"
+   ],
+   "caption": "How to restore a rusty cast iron pan in four steps.\n\n1. Scrub the rust off, down to bare metal\n2. Dry it completely\n3. Rub in a thin coat of oil, everywhere\n4. Bake it upside down for an hour in a hot oven\n\nRust is cosmetic. The pan underneath is fine.\n\nSave this for the skillet in your parents' garage.\n\n#buyitforlife #bifl #castiron #repairdontreplace #fixit",
+   "alt_text": null,
+   "first_comment": "Ever rescued one? Tell us how bad it was."
+  },
+  {
+   "slot_utc": "2026-12-10T12:00:00Z",
+   "number": "025",
+   "slug": "025-cheap-twice",
+   "kind": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/025-cheap-twice/1.jpg"
+   ],
+   "caption": "What did you buy cheap, twice?\n\nThe umbrella. The headphones. The office chair. Confess.\n\n#buyitforlife #bifl #builttolast #deinfluencing #underconsumptioncore",
+   "alt_text": "Text on a receipt-style card: What did you buy cheap, twice? Confess. We've all got one.",
+   "first_comment": null
+  },
+  {
+   "slot_utc": "2026-12-10T17:00:00Z",
+   "number": "026",
+   "slug": "026-iron-ranger",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/026-iron-ranger/7.jpg"
+   ],
+   "caption": "Are Red Wing Iron Ranger boots buy it for life? The verdict.\n\nMade in the USA with a Goodyear welt, which means the sole is stitched on and can be replaced. Red Wing runs its own repair shop at the factory in Minnesota.\n\nThe catch: $350, and a hard break-in.\n\nAbout $55 a year over a decade with two resoles. Verdict: buy them, then resole them.\n\nSend this to someone who replaces their boots every winter.\n\nPhoto: Steven Walling, CC BY-SA 3.0, via Wikimedia Commons.\n\n#buyitforlife #bifl #redwing #ironranger #goodyearwelt",
+   "alt_text": null,
+   "first_comment": "How many resoles are yours on?"
+  },
+  {
+   "slot_utc": "2026-12-10T20:00:00Z",
+   "number": "027",
+   "slug": "027-buy-used",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/027-buy-used/7.jpg"
+   ],
+   "caption": "5 things to buy used before you buy new.\n\n1. Jeans\n2. Cast iron\n3. Hand tools\n4. Solid wood furniture\n5. Mechanical watches\n\nThe best durability test is twenty years of someone else using it.\n\nSave this for your next trip to a flea market.\n\n#buyitforlife #bifl #secondhand #vintage #thrifted",
+   "alt_text": null,
+   "first_comment": "What would you add as number 6?"
+  }
+ ]
+}
