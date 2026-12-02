@@ -2,6 +2,24 @@
  "timezone_note": "slot_utc is UTC; Rome is UTC+1 in December",
  "posts": [
   {
+   "slot_utc": "2026-12-02T20:00:00Z",
+   "number": "003",
+   "slug": "003-the-math",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/5.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/6.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/003-the-math/7.jpg"
+   ],
+   "caption": "Are expensive boots actually cheaper? Cost per year, calculated.\n\n$60 boots replaced every year: $600 over ten years.\n$350 boots resoled twice: $550 over ten years.\n\n$60 a year against $55. Closer than the internet told you.\n\nThe real difference: ten pairs thrown away against none. And year eleven.\n\nThese are example numbers. The formula is the point: (price + repairs) ÷ years.\n\nSend this to someone who says quality always pays for itself.\n\n#buyitforlife #bifl #costperwear #builttolast #slowfashion",
+   "alt_text": null,
+   "first_comment": "Run the formula on something you own and post your cost per year."
+  },
+  {
    "slot_utc": "2026-12-03T12:00:00Z",
    "number": "002",
    "slug": "002-brand-sold",
