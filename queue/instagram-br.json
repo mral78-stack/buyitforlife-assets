@@ -1,0 +1,101 @@
+{
+ "timezone_note": "slot_utc is UTC. Brasilia = UTC-3: 15:00Z=12:00, 21:00Z=18:00, 00:00Z=21:00 of the previous day.",
+ "posts": [
+  {
+   "slot_utc": "2026-12-04T21:00:00Z",
+   "number": "B01",
+   "slug": "b01-havaianas-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b01-havaianas-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b01-havaianas-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b01-havaianas-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b01-havaianas-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b01-havaianas-pov/5.jpg"
+   ],
+   "caption": "Havaianas vale a pena? Criada em 1962 pela Alpargatas, inspirada na zori japonesa, por volta de R$ 30.\n\nO porém: não é pra vida toda. Borracha gasta.\n\nChinelo é Havaianas. O resto é cópia. Concorda, ou tem chinelo melhor?\n\nFoto: Valenzuela400, CC BY-SA 4.0, via Wikimedia Commons.\n\n#havaianas #chinelo #compreumavez #consumoconsciente #feitonobrasil",
+   "alt_text": null,
+   "first_comment": "Quantos anos tem a sua Havaianas mais velha?"
+  },
+  {
+   "slot_utc": "2026-12-05T00:00:00Z",
+   "number": "B02",
+   "slug": "b02-filtro-barro-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b02-filtro-barro-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b02-filtro-barro-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b02-filtro-barro-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b02-filtro-barro-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b02-filtro-barro-pov/5.jpg"
+   ],
+   "caption": "Filtro de barro vale a pena? Funciona por gravidade, sem energia elétrica, e deixa a água fresca sem geladeira. Por volta de R$ 350.\n\nO porém: ele precisa de você. Lave sem sabão e troque a vela no prazo do fabricante.\n\nFiltro de barro ou purificador elétrico?\n\nFoto: Fronteira, CC BY-SA 4.0, via Wikimedia Commons.\n\n#filtrodebarro #compreumavez #consumoconsciente #casabrasileira #economiadomestica",
+   "alt_text": null,
+   "first_comment": "Na casa de quem ainda tem filtro de barro?"
+  },
+  {
+   "slot_utc": "2026-12-05T15:00:00Z",
+   "number": "B03",
+   "slug": "b03-panela-ferro-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b03-panela-ferro-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b03-panela-ferro-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b03-panela-ferro-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b03-panela-ferro-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b03-panela-ferro-pov/5.jpg"
+   ],
+   "caption": "Panela de ferro vale a pena? Ferro fundido, sem revestimento: o antiaderente vem do óleo e do uso.\n\nO porém: é pesada e enferruja. Seque no fogo e passe óleo.\n\nAntiaderente é assinatura. Ferro é compra.\n\nFoto: Museu do Colono, Midiateca Capixaba, CC BY-SA 4.0, via Wikimedia Commons.\n\n#paneladeferro #compreumavez #consumoconsciente #cozinhabrasileira #ferrofundido",
+   "alt_text": null,
+   "first_comment": "Qual é a panela mais velha da sua casa?"
+  },
+  {
+   "slot_utc": "2026-12-05T21:00:00Z",
+   "number": "B04",
+   "slug": "b04-casio-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b04-casio-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b04-casio-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b04-casio-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b04-casio-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b04-casio-pov/5.jpg"
+   ],
+   "caption": "Casio F-91W vale a pena? À venda desde junho de 1989, bateria de cerca de 7 anos, por volta de R$ 110.\n\nO porém: tem muita falsificação. Compre em loja de confiança. E resistente à água não é à prova d'água.\n\nUm relógio de R$ 110 é todo o relógio que você precisa. Concorda?\n\nFoto: Multicherry, CC BY-SA 4.0, via Wikimedia Commons.\n\n#casio #f91w #relogio #compreumavez #consumoconsciente",
+   "alt_text": null,
+   "first_comment": "Há quantos anos você tem o seu?"
+  },
+  {
+   "slot_utc": "2026-12-06T00:00:00Z",
+   "number": "B05",
+   "slug": "b05-levis-brecho-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b05-levis-brecho-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b05-levis-brecho-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b05-levis-brecho-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b05-levis-brecho-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b05-levis-brecho-pov/5.jpg"
+   ],
+   "caption": "Levi's 501 vale a pena? Vale, mas compre no brechó antes. Patente de 20 de maio de 1873, rebites nos pontos de tensão, braguilha de botões.\n\nO porém: a 501 de hoje não é a de 1980. A Levi's diz que já mudou a calça mais de 30 vezes.\n\nNova ou de brechó: de que lado você está?\n\nFoto: Olgierd Rudak, CC0, via Wikimedia Commons.\n\n#levis501 #brecho #garimpo #compreumavez #consumoconsciente",
+   "alt_text": null,
+   "first_comment": "Qual foi o seu melhor garimpo de brechó?"
+  },
+  {
+   "slot_utc": "2026-12-06T15:00:00Z",
+   "number": "B06",
+   "slug": "b06-lista-pov",
+   "kind": "carousel",
+   "image_urls": [
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b06-lista-pov/1.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b06-lista-pov/2.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b06-lista-pov/3.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b06-lista-pov/4.jpg",
+    "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b06-lista-pov/5.jpg"
+   ],
+   "caption": "Minha lista de compre uma vez: panela de ferro, filtro de barro, Casio F-91W e 501 de brechó.\n\nO porém: comprar uma vez custa mais na hora, e pede cuidado depois.\n\nBarato que quebra sai caro. O que você comprou uma vez e nunca mais?\n\nFoto: Cullen328, CC BY-SA 3.0, via Wikimedia Commons.\n\n#compreumavez #consumoconsciente #valeapena #pravidatoda #desinfluenciando",
+   "alt_text": null,
+   "first_comment": "Salva pra próxima vez que a mão coçar pra comprar."
+  }
+ ]
+}
