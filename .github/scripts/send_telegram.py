@@ -4,7 +4,7 @@ Reads phone/<account>/<yyyy-MM-dd-HH>.json (key = slot in Brasilia time, UTC-3).
 Sends the slides as one album, then the title and the caption as separate plain messages.
 Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional KEY (force a slot), DRY_RUN=1.
 """
-import datetime, json, os, pathlib, sys, time, urllib.request
+import datetime, json, os, pathlib, sys, time, urllib.error, urllib.request
 
 ACCOUNT = os.environ.get("ACCOUNT", "br")
 WINDOW_MIN = 150  # a slot is "due" from its time until 150 minutes later
@@ -23,13 +23,36 @@ def due_file(folder, now_utc, key=None):
     return None
 
 
-def call(token, method, payload):
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}",
-                                 data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        body = json.load(r)
+def post(token, method, data, content_type):
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data,
+                                 headers={"Content-Type": content_type})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            body = json.load(r)
+    except urllib.error.HTTPError as e:  # show Telegram's reason, never the URL (it holds the token)
+        sys.exit(f"Telegram {method} failed: {e.code} {e.read().decode(errors='replace')[:300]}")
     if not body.get("ok"):
         sys.exit(f"Telegram {method} failed")
+
+
+def call(token, method, payload):
+    post(token, method, json.dumps(payload).encode(), "application/json")
+
+
+def send_album(token, chat, urls):
+    """Upload the slides as files: more reliable than letting Telegram fetch the URLs."""
+    boundary = "----phonequeue7d1f"
+    media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(urls))]
+    parts = []
+    for name, value in (("chat_id", str(chat)), ("media", json.dumps(media))):
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n'.encode())
+    for i, u in enumerate(urls):
+        local = pathlib.Path(u.split("/main/", 1)[1])
+        blob = local.read_bytes() if local.exists() else urllib.request.urlopen(u, timeout=60).read()
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="p{i}"; filename="{i + 1}.jpg"\r\n'
+                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + blob + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    post(token, "sendMediaGroup", b"".join(parts), f"multipart/form-data; boundary={boundary}")
 
 
 def setup(token):
@@ -60,7 +83,7 @@ def main():
     if os.environ.get("DRY_RUN") or not token or not chat:
         print("Dry run or secrets missing: nothing sent.")
         return
-    call(token, "sendMediaGroup", {"chat_id": chat, "media": [{"type": "photo", "media": u} for u in post["images"]]})
+    send_album(token, chat, post["images"])
     # One message per piece, so each can be copied whole with a long press.
     parts = [f"{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}\nTikTok, titolo:", post["title"],
              "TikTok, descrizione:", post["caption"]]
