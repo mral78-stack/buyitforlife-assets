@@ -1,0 +1,56 @@
+"""Send the phone-queue post that is due now to a Telegram chat.
+
+Reads phone/<account>/<yyyy-MM-dd-HH>.json (key = slot in Brasilia time, UTC-3).
+Sends the slides as one album, then the title and the caption as tap-to-copy text.
+Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional KEY (force a slot), DRY_RUN=1.
+"""
+import datetime, html, json, os, pathlib, sys, urllib.request
+
+ACCOUNT = os.environ.get("ACCOUNT", "br")
+WINDOW_MIN = 150  # a slot is "due" from its time until 150 minutes later
+
+
+def due_file(folder, now_utc, key=None):
+    if key:
+        f = folder / f"{key}.json"
+        return f if f.exists() else None
+    local = now_utc - datetime.timedelta(hours=3)
+    for f in sorted(folder.glob("*.json")):
+        slot = datetime.datetime.strptime(f.stem, "%Y-%m-%d-%H")
+        late = (local - slot).total_seconds() / 60
+        if 0 <= late < WINDOW_MIN:
+            return f
+    return None
+
+
+def call(token, method, payload):
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}",
+                                 data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        body = json.load(r)
+    if not body.get("ok"):
+        sys.exit(f"Telegram {method} failed")
+
+
+def main():
+    now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+    f = due_file(pathlib.Path("phone") / ACCOUNT, now, os.environ.get("KEY") or None)
+    if not f:
+        print("No post due now.")
+        return
+    post = json.loads(f.read_text())
+    print("Due:", f.name, post["number"])
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if os.environ.get("DRY_RUN") or not token or not chat:
+        print("Dry run or secrets missing: nothing sent.")
+        return
+    call(token, "sendMediaGroup", {"chat_id": chat, "media": [{"type": "photo", "media": u} for u in post["images"]]})
+    call(token, "sendMessage", {"chat_id": chat, "parse_mode": "HTML", "text":
+         f"<b>{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}</b>\n\n"
+         f"Titolo:\n<code>{html.escape(post['title'])}</code>\n\n"
+         f"Descrizione:\n<code>{html.escape(post['caption'])}</code>"})
+    print("Sent.")
+
+
+if __name__ == "__main__":
+    main()

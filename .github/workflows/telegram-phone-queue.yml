@@ -1,0 +1,25 @@
+name: Telegram phone queue
+on:
+  schedule:
+    - cron: "55 14,20,23 * * *"   # 5 minutes before 12:00, 18:00, 21:00 Brasilia
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Slot to send, e.g. 2026-12-05-18 (empty = the one due now)"
+        required: false
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the slot
+        if: github.event_name == 'schedule'
+        run: sleep 300
+      - name: Send due post
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KEY: ${{ github.event.inputs.key }}
+        run: python3 .github/scripts/send_telegram.py
