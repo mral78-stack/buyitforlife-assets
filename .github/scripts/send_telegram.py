@@ -62,8 +62,13 @@ def main():
         return
     call(token, "sendMediaGroup", {"chat_id": chat, "media": [{"type": "photo", "media": u} for u in post["images"]]})
     # One message per piece, so each can be copied whole with a long press.
-    for text in (f"{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}\nTitolo:", post["title"],
-                 "Descrizione:", post["caption"]):
+    parts = [f"{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}\nTikTok, titolo:", post["title"],
+             "TikTok, descrizione:", post["caption"]]
+    if post.get("instagram_caption"):
+        parts += ["Instagram, descrizione:", post["instagram_caption"]]
+    if post.get("instagram_first_comment"):
+        parts += ["Instagram, primo commento:", post["instagram_first_comment"]]
+    for text in parts:
         call(token, "sendMessage", {"chat_id": chat, "text": text})
         time.sleep(1)
     print("Sent.")
