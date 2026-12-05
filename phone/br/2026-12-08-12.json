@@ -1,0 +1,20 @@
+{
+ "number": "B12",
+ "slot_brasilia": "2026-12-08 12:00",
+ "title": "POV: você compra cápsula de café toda semana",
+ "caption": "Coador de pano vale a pena? É feito de pano, não usa energia e o único lixo é a borra. O porém: tem que lavar toda vez, e um dia ele pede troca. O café do Brasil nunca precisou de cápsula. Coador de pano, papel ou cápsula? Foto: José Rosael/Hélio Nobre/Museu Paulista da USP, CC BY-SA 4.0, via Wikimedia Commons. #coadordepano #cafecoado #cafe #compreumavez #consumoconsciente",
+ "images": [
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/1.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/2.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/3.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/4.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/5.jpg"
+ ],
+ "images_save_order": [
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/5.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/4.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/3.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/2.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b12-coador-pov/1.jpg"
+ ]
+}
