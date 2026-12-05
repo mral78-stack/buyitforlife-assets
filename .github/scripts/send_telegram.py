@@ -32,7 +32,23 @@ def call(token, method, payload):
         sys.exit(f"Telegram {method} failed")
 
 
+def setup(token):
+    """Reply to whoever wrote to the bot most recently with their chat id (never printed in logs)."""
+    with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates", timeout=60) as r:
+        updates = json.load(r).get("result", [])
+    chats = [u["message"]["chat"]["id"] for u in updates if "message" in u]
+    if not chats:
+        sys.exit("No message found: write something to the bot, then run setup again.")
+    call(token, "sendMessage", {"chat_id": chats[-1], "parse_mode": "HTML", "text":
+         f"Il tuo ID chat è:\n<code>{chats[-1]}</code>\n\nCopialo nel segreto TELEGRAM_CHAT_ID su GitHub."})
+    print("Chat id sent to the chat.")
+
+
 def main():
+    if os.environ.get("KEY") == "setup":
+        if not os.environ.get("TELEGRAM_BOT_TOKEN"):
+            sys.exit("TELEGRAM_BOT_TOKEN secret is missing.")
+        return setup(os.environ["TELEGRAM_BOT_TOKEN"])
     now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
     f = due_file(pathlib.Path("phone") / ACCOUNT, now, os.environ.get("KEY") or None)
     if not f:
