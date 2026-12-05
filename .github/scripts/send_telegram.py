@@ -1,10 +1,10 @@
 """Send the phone-queue post that is due now to a Telegram chat.
 
 Reads phone/<account>/<yyyy-MM-dd-HH>.json (key = slot in Brasilia time, UTC-3).
-Sends the slides as one album, then the title and the caption as tap-to-copy text.
+Sends the slides as one album, then the title and the caption as separate plain messages.
 Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional KEY (force a slot), DRY_RUN=1.
 """
-import datetime, html, json, os, pathlib, sys, urllib.request
+import datetime, json, os, pathlib, sys, time, urllib.request
 
 ACCOUNT = os.environ.get("ACCOUNT", "br")
 WINDOW_MIN = 150  # a slot is "due" from its time until 150 minutes later
@@ -61,10 +61,11 @@ def main():
         print("Dry run or secrets missing: nothing sent.")
         return
     call(token, "sendMediaGroup", {"chat_id": chat, "media": [{"type": "photo", "media": u} for u in post["images"]]})
-    call(token, "sendMessage", {"chat_id": chat, "parse_mode": "HTML", "text":
-         f"<b>{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}</b>\n\n"
-         f"Titolo:\n<code>{html.escape(post['title'])}</code>\n\n"
-         f"Descrizione:\n<code>{html.escape(post['caption'])}</code>"})
+    # One message per piece, so each can be copied whole with a long press.
+    for text in (f"{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}\nTitolo:", post["title"],
+                 "Descrizione:", post["caption"]):
+        call(token, "sendMessage", {"chat_id": chat, "text": text})
+        time.sleep(1)
     print("Sent.")
 
 
