@@ -1,22 +1,22 @@
 {
- "number": "B14",
+ "number": "B13",
  "slot_brasilia": "2026-12-08 21:00",
- "title": "POV: tem coisa na sua casa mais velha que você",
- "caption": "Qual objeto da sua casa é mais velho que você? A panela da avó, o relógio do pai, o filtro da cozinha. Não vale o mais caro: vale o que ainda funciona. Comenta o objeto e a idade. Foto: Fronteira, CC BY-SA 4.0, via Wikimedia Commons. #compreumavez #pravidatoda #heranca #casabrasileira #consumoconsciente",
- "instagram_caption": "Qual objeto da sua casa é mais velho que você?\n\nA panela da avó, o relógio do pai, o filtro da cozinha. Não vale o mais caro: vale o que ainda funciona.\n\nComenta o objeto e a idade.\n\nFoto: Fronteira, CC BY-SA 4.0, via Wikimedia Commons.\n\n#compreumavez #pravidatoda #heranca #casabrasileira #consumoconsciente",
- "instagram_first_comment": null,
+ "title": "POV: você acha panela boa cara demais",
+ "caption": "Panela barata ou panela boa? A conta em 10 anos. Antiaderente de R$ 60 trocada a cada 2 anos: R$ 300. Panela de ferro de R$ 150, uma vez: R$ 150. São números de exemplo. Troque pelos seus. Barato não é o preço. É o preço por ano. Foto: Museu do Colono, Midiateca Capixaba, CC BY-SA 4.0, via Wikimedia Commons. #paneladeferro #economiadomestica #compreumavez #consumoconsciente #valeapena",
+ "instagram_caption": "Panela barata ou panela boa? A conta em 10 anos.\n\nAntiaderente de R$ 60 trocada a cada 2 anos: R$ 300.\nPanela de ferro de R$ 150, uma vez: R$ 150.\n\nSão números de exemplo. Troque pelos seus.\n\nBarato não é o preço. É o preço por ano.\n\nFoto: Museu do Colono, Midiateca Capixaba, CC BY-SA 4.0, via Wikimedia Commons.\n\n#paneladeferro #economiadomestica #compreumavez #consumoconsciente #valeapena",
+ "instagram_first_comment": "Quanto durou a sua última frigideira?",
  "images": [
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/1.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/2.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/3.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/4.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/5.jpg"
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/1.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/2.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/3.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/4.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/5.jpg"
  ],
  "images_save_order": [
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/5.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/4.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/3.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/2.jpg",
-  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b14-heranca-pov/1.jpg"
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/5.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/4.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/3.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/2.jpg",
+  "https://raw.githubusercontent.com/mral78-stack/buyitforlife-assets/main/b13-conta-pov/1.jpg"
  ]
 }
