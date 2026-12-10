@@ -1,26 +1,71 @@
 """Send the phone-queue post that is due now to a Telegram chat.
 
+GitHub starts scheduled runs late or not at all, so each run sends every unsent slot of the last
+CATCH_UP_H hours, then waits for the next slot if it is near. Sent slots are kept in phone/sent-<account>.json.
+
 Reads phone/<account>/<yyyy-MM-dd-HH>.json (key = slot in Brasilia time, UTC-3).
 Sends the slides as one album, then the title and the caption as separate plain messages.
 Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional KEY (force a slot), DRY_RUN=1.
 """
-import datetime, json, os, pathlib, sys, time, urllib.error, urllib.request
+import datetime, json, os, pathlib, subprocess, sys, time, urllib.error, urllib.request
 
 ACCOUNT = os.environ.get("ACCOUNT", "br")
-WINDOW_MIN = 150  # a slot is "due" from its time until 150 minutes later
+CATCH_UP_H = 14  # a missed slot is still sent this long after its time
+WAIT_H = 3       # a run waits for the next slot if it is this close
 
 
-def due_file(folder, now_utc, key=None):
-    if key:
-        f = folder / f"{key}.json"
-        return f if f.exists() else None
-    local = now_utc - datetime.timedelta(hours=3)
+def slot_time(f):
+    """Slot of a queue file, as naive UTC (Brasilia is UTC-3)."""
+    return datetime.datetime.strptime(f.stem, "%Y-%m-%d-%H") + datetime.timedelta(hours=3)
+
+
+def utc_now():
+    return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+
+
+def sent_path():
+    return pathlib.Path("phone") / f"sent-{ACCOUNT}.json"
+
+
+def load_sent():
+    return set(json.loads(sent_path().read_text())) if sent_path().exists() else set()
+
+
+def plan(folder, now, sent):
+    """Return (files due now, seconds until the next near slot or None)."""
+    due, wait = [], None
     for f in sorted(folder.glob("*.json")):
-        slot = datetime.datetime.strptime(f.stem, "%Y-%m-%d-%H")
-        late = (local - slot).total_seconds() / 60
-        if 0 <= late < WINDOW_MIN:
-            return f
-    return None
+        if f.stem in sent:
+            continue
+        ahead = (slot_time(f) - now).total_seconds()
+        if -CATCH_UP_H * 3600 < ahead <= 0:
+            due.append(f)
+        elif 0 < ahead <= WAIT_H * 3600 and wait is None:
+            wait = ahead
+    return due, wait
+
+
+def git(*args):
+    return subprocess.run(["git", "-c", "user.name=github-actions[bot]", "-c",
+                           "user.email=41898282+github-actions[bot]@users.noreply.github.com", *args]).returncode
+
+
+def mark_sent(key):
+    on_ci = os.environ.get("GITHUB_ACTIONS")
+    for attempt in range(5):
+        sent_path().write_text(json.dumps(sorted(load_sent() | {key}), indent=1) + "\n")
+        if not on_ci:
+            return
+        git("add", str(sent_path()))
+        if git("diff", "--cached", "--quiet") == 0:  # already recorded
+            return
+        git("commit", "-q", "-m", f"Sent {key} [skip ci]")
+        if git("push", "-q", "origin", "HEAD:main") == 0:
+            return
+        git("fetch", "-q", "origin", "main")
+        git("reset", "-q", "--hard", "origin/main")
+        time.sleep(3)
+    sys.exit(f"Could not record {key} as sent")
 
 
 def post(token, method, data, content_type):
@@ -72,17 +117,39 @@ def main():
         if not os.environ.get("TELEGRAM_BOT_TOKEN"):
             sys.exit("TELEGRAM_BOT_TOKEN secret is missing.")
         return setup(os.environ["TELEGRAM_BOT_TOKEN"])
-    now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
-    f = due_file(pathlib.Path("phone") / ACCOUNT, now, os.environ.get("KEY") or None)
-    if not f:
-        print("No post due now.")
-        return
+    folder = pathlib.Path("phone") / ACCOUNT
+    key = os.environ.get("KEY")
+    if key == "selftest":  # checks that a run can record a sent slot; sends nothing
+        mark_sent("selftest")
+        return print("Selftest ok.")
+    if key:
+        f = folder / f"{key}.json"
+        if not f.exists():
+            sys.exit(f"No queue file for {key}")
+        return send(f)
+    while True:
+        if os.environ.get("GITHUB_ACTIONS"):  # pick up new posts and sends made by other runs
+            git("fetch", "-q", "origin", "main")
+            git("reset", "-q", "--hard", "origin/main")
+        due, wait = plan(folder, utc_now(), load_sent())
+        if due:
+            if not send(due[0]):
+                return
+            continue
+        if wait is None or os.environ.get("DRY_RUN"):
+            print("No post due now.")
+            return
+        print(f"Next slot in {wait / 60:.0f} min: waiting.", flush=True)
+        time.sleep(wait + 1)
+
+
+def send(f):
     post = json.loads(f.read_text())
     print("Due:", f.name, post["number"])
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if os.environ.get("DRY_RUN") or not token or not chat:
         print("Dry run or secrets missing: nothing sent.")
-        return
+        return False
     send_album(token, chat, post["images"])
     # One message per piece, so each can be copied whole with a long press.
     parts = [f"{post['number']} · @compreumavez · {post['slot_brasilia'][-5:]}\nTikTok, titolo:", post["title"],
@@ -94,7 +161,9 @@ def main():
     for text in parts:
         call(token, "sendMessage", {"chat_id": chat, "text": text})
         time.sleep(1)
-    print("Sent.")
+    mark_sent(f.stem)
+    print("Sent.", flush=True)
+    return True
 
 
 if __name__ == "__main__":
